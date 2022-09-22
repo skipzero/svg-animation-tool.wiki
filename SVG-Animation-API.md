@@ -13,3 +13,23 @@ function createSVGElement(tag, attrs) {
   return elm;
 }
 ```
+
+## Animation
+
+### animateMotion
+
+The animateMotion element moves the element along a [path](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/path).
+
+```js
+// Create the animation element.
+const elmAnim = createSVGElement('animateMotion', {
+  dur: '4s',
+  repeatCount: 'indefinite',
+  path,
+});
+// Update the element and add the animation.
+// Reset cx,cy because they act as an offset to the path position.
+elmToBeAnimated.setAttribute('cx', 0);
+elmToBeAnimated.setAttribute('cy', 0);
+elmToBeAnimated.appendChild(elmAnim);
+```
