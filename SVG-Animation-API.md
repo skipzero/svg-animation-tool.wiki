@@ -33,3 +33,19 @@ elmToBeAnimated.setAttribute('cx', 0);
 elmToBeAnimated.setAttribute('cy', 0);
 elmToBeAnimated.appendChild(elmAnim);
 ```
+
+
+### animate
+
+The animate element changes an attribute of its parent over time.
+
+```js
+const elmAnim = createSVGElement('animate', {
+  'attributeName': 'cx',
+  'values': '70;400;70',
+  'dur': '5s',
+  'repeatCount': 'indefinite',
+});
+// Update the element and add the animation.
+elmToBeAnimated.appendChild(elmAnim);
+```
